@@ -607,6 +607,7 @@ footer .socials a { color: var(--ink); text-decoration: none; border-bottom: 1px
 .hero-reel h1 span { display: block; }
 .hero-reel h1 { line-height: 1.05; font-size: clamp(3rem, 8vw, 5.5rem); }
 .hero-reel h1 .amp { font-size: .7em; margin: .1em 0; }
+.hero-reel h1 .hero-reel-sub { font-family: var(--body); line-height: 1.6; letter-spacing: .22em; margin-top: 1.5rem; }
 
 /* Headline font: Times New Roman, like "Meet the Founders" on fosterrealty.com (Tinos is the free look-alike for devices without it) */
 h1, h2, .tour-copy h3, .feat-copy h3 { font-weight: 400; letter-spacing: 0; }
